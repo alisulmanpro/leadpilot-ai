@@ -55,16 +55,16 @@ export default function Home() {
       <div className="container nav-shell">
         <Brand />
         <nav className="desktop-nav" aria-label="Main navigation">{nav.map(([label, href]) => <a key={href} href={href}>{label}</a>)}</nav>
-        <a className="button button-outline" href="#preview">Explore demo <span aria-hidden="true">↗</span></a>
+        <a className="button button-outline" href="#preview">Explore demo <span className="arrow-up-right" aria-hidden="true" /></a>
       </div>
     </header>
     <main id="main">
       <section className="hero" aria-labelledby="hero-title"><div className="container hero-inner">
         <Entry className="hero-badge"><i aria-hidden="true" />AI outreach for B2B teams</Entry>
-        <Entry delay={0.055}><h1 id="hero-title">Find the right leads.<span>Write a better first email.</span></h1></Entry>
+        <Entry delay={0.055}><h1 id="hero-title">Find the right leads.<span className="hero-accent">Write a better <span>first email.</span></span></h1></Entry>
         <Entry delay={0.11}><p className="hero-summary">Research prospects, draft personalized outreach and review every message before it goes out. Built for agencies and B2B teams.</p></Entry>
         <Entry delay={0.165} className="hero-actions">
-          <a className="button" href="#preview">Explore demo <span aria-hidden="true">↗</span></a>
+          <a className="button" href="#preview">Explore demo <span className="arrow-up-right" aria-hidden="true" /></a>
           <a className="button button-outline" href="#how-it-works">See how it works</a>
         </Entry>
         <p className="hero-note">Product concept · No account required</p>
@@ -105,7 +105,7 @@ export default function Home() {
       <section className="container closing" aria-labelledby="closing-heading"><div className="closing-panel">
         <p className="eyebrow">Your next campaign</p><h2 id="closing-heading">Start with a better list.</h2>
         <p>See how LeadPilot AI takes a prospect from discovery to a draft you can review.</p>
-        <a href="#preview" className="button">Explore the demo <span aria-hidden="true">↗</span></a>
+        <a href="#preview" className="button">Explore the demo <span className="arrow-up-right" aria-hidden="true" /></a>
       </div></section>
     </main>
     <footer className="site-footer"><div className="container">
@@ -113,7 +113,7 @@ export default function Home() {
         <div className="footer-brand"><Brand /><p>A fictional SaaS concept for agencies and B2B teams that want to research prospects and draft more personal outreach.</p></div>
         <nav aria-label="Footer product links"><h2>Product</h2><a href="#preview">Dashboard preview</a><a href="#features">Features</a><a href="#how-it-works">How it works</a></nav>
         <nav aria-label="Footer information links"><h2>Resources</h2><a href="#pricing">Sample plans</a><a href="#faq">Frequently asked questions</a><a href="#pricing-faq">About pricing</a></nav>
-        <nav aria-label="Footer project links"><h2>Project</h2><a href="https://github.com/alisulmanpro/leadpilot-ai">Source on GitHub <span aria-hidden="true">↗</span></a><a href="#top">Back to top <span aria-hidden="true">↑</span></a></nav>
+        <nav aria-label="Footer project links"><h2>Project</h2><a href="https://github.com/alisulmanpro/leadpilot-ai">Source on GitHub <span className="arrow-up-right" aria-hidden="true" /></a><a href="#top">Back to top <span aria-hidden="true">↑</span></a></nav>
       </div>
       <div className="footer-bottom"><p>LeadPilot AI · Portfolio demo</p><p>No real outreach, accounts or payments.</p></div>
     </div></footer>
